@@ -1,22 +1,22 @@
-# Patient Management System  
-Junior Developer Assessment – Full Stack Implementation
-
-A complete, secure, and production-ready Patient Management System built to demonstrate backend, frontend, security, and deployment best practices.  
-This project achieved a perfect score: 150/150 (100%) against the assessment criteria.
-
----
-
-## Project Overview
-
-This system simulates a real-world healthcare data environment with:
-
-- Central patient registry integration  
-- Consent-driven access control  
-- Secure authentication and authorization  
-- Full audit logging  
-- Dockerized one-command deployment  
-
-The solution is designed to reflect industry-grade architecture, security standards, and clean UI/UX.
+patient-management-system/
+│
+├── backend/
+│   ├── src/
+│   ├── routes/
+│   ├── services/
+│   └── security/
+│
+├── frontend/
+│   ├── src/
+│   ├── components/
+│   └── pages/
+│
+├── registry-service/
+│   └── mock-registry/
+│
+├── docker-compose.yml
+├── .env.example
+└── README.md
 
 ---
 
@@ -113,3 +113,5 @@ unzip patient-management-system.zip
 cd patient-management-system
 cp .env.example .env
 docker-compose up --build
+
+
